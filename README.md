@@ -1,55 +1,87 @@
-Still Alive ☕ 🍰
+<a name="readme-top"></a>
+
+<div align="center">
+
+## Still Alive ☕ 🍰
+
 "I'm doing science and I'm still alive."
 
-A minimalist, lightweight, and discreet virtual mouse jiggler written in PowerShell. Designed to keep your session active without the need for bulky software or physical hardware.
+A minimalist, lightweight, and discreet virtual mouse jiggler written in PowerShell. Designed to keep your session active without bulky software or physical hardware.
 
-🚀 Features
-Invisible Operation: Simulates {SCROLLLOCK} toggles to prevent idle status without moving your cursor or interrupting your work.
+</div>
 
-Stealth Mode: Includes an installer that sets up a hidden startup task with a generic system icon.
+<details>
+<summary>Tabla de contenidos</summary>
 
-Smart Instance Control: Automatically detects and stops previous instances to prevent resource hogging.
+- [Still Alive ☕ 🍰](#still-alive--)
+- [🚀 Features](#-features)
+- [🛠️ Installation & Setup](#️-installation--setup)
+- [📋 Usage](#-usage)
+- [⚠️ Disclaimer & Security Notes](#️-disclaimer--security-notes)
+- [🧪 Testing... Forever.](#-testing-forever)
 
-Zero Dependencies: Works natively on Windows using PowerShell—no extra .exe files required.
+</details>
 
-🛠️ Installation & Setup
-Clone the Repository:
+## 🚀 Features
 
-Bash
-git clone https://github.com/your-user/still-alive.git
-The "Boring Name" Strategy (Recommended):
-Before running the installer, rename jiggler.ps1 to something incredibly dull to stay under the radar:
+- **Invisible Operation**: Simulates {SCROLLLOCK} toggles to prevent idle status without moving your cursor or interrupting your work.
+- **Stealth Mode**: Includes an installer that sets up a hidden startup task with a generic system icon.
+- **Smart Instance Control**: Automatically detects and stops previous instances to prevent resource hogging.
+- **Zero Dependencies**: Works natively on Windows using PowerShell—no extra .exe files required.
 
-WinUpdateHelper.ps1
+<p align="right">(<a href="#readme-top">volver arriba</a>)</p>
 
-MouseDriverFix.ps1
+## 🛠️ Installation & Setup
 
-SystemMaintenance.ps1
+### 1. Clone the Repository
 
-Run the Installer:
-Right-click install.ps1 and select Run with PowerShell.
+    git clone https://github.com/your-user/still-alive.git
+
+### 2. The "Boring Name" Strategy (Recommended)
+
+Before running the installer, rename jiggler.ps1 to something incredibly dull:
+
+    WinUpdateHelper.ps1
+    MouseDriverFix.ps1
+    SystemMaintenance.ps1
+
+### 3. Run the Installer
+
+Right-click install.ps1 and select:
+
+    Run with PowerShell
+
 This will create a hidden shortcut in your Startup folder disguised as a system process.
 
-📋 Usage
-Once installed, the script runs automatically at login. If you prefer manual execution:
+<p align="right">(<a href="#readme-top">volver arriba</a>)</p>
 
-PowerShell
-powershell.exe -ExecutionPolicy Bypass -WindowStyle Hidden -File "YourBoringName.ps1"
-⚠️ Disclaimer & Security Notes
-For educational and personal productivity purposes only. Before using this on a corporate device, please consider:
+## 📋 Usage
 
-IT Policies: Some organizations prohibit automation scripts. Always respect your local IT guidelines.
+Once installed, the script runs automatically at login.
 
-Security Software: Advanced EDRs (like CrowdStrike or SentinelOne) may flag SendKeys behavior or hidden PowerShell windows as suspicious.
+Manual execution:
 
-PowerShell Restrictions: If your organization enforces a strict Execution Policy via GPO, the -Bypass flag might be blocked.
+    powershell.exe -ExecutionPolicy Bypass -WindowStyle Hidden -File "YourBoringName.ps1"
 
-Use at your own risk: The author is not responsible for any disciplinary actions, "incidents", or technical issues resulting from the use of this script.
+<p align="right">(<a href="#readme-top">volver arriba</a>)</p>
 
-🧪 Testing... Forever.
-Upon manual launch, the script will initialize the Still Alive Protocol:
+## ⚠️ Disclaimer & Security Notes
 
-Plaintext
-Initializating Still Alive Protocol...
-Bypassing morality core...
-Success. You are now testing forever.
+For educational and personal productivity purposes only. Before using this on a corporate device:
+
+- **IT Policies**: Some organizations prohibit automation scripts. Respect your local IT guidelines.
+- **Security Software**: Advanced EDRs (e.g., CrowdStrike, SentinelOne) may flag SendKeys behavior or hidden PowerShell windows as suspicious.
+- **PowerShell Restrictions**: If your organization enforces strict Execution Policy via GPO, the -Bypass flag may be blocked.
+- **Use at your own risk**: The author is not responsible for disciplinary actions, incidents, or technical issues.
+
+<p align="right">(<a href="#readme-top">volver arriba</a>)</p>
+
+## 🧪 Testing... Forever.
+
+Upon manual launch, the script initializes the Still Alive Protocol:
+
+    Initializating Still Alive Protocol...
+    Bypassing morality core...
+    Success. You are now testing forever.
+
+<p align="right">(<a href="#readme-top">volver arriba</a>)</p>
